@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Revi Daerobi 👋
 
-<!--
-**ReviDaerobi/ReviDaerobi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a university pakuan student focused on web development.
+I like building [type of apps] and learning how to deploy them.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on: [project]
+- 🌱 Learning: [skill]
+- 🤝 Open to: internships and collaboration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+**Frontend:** HTML, CSS, JavaScript, React
+**Backend:** Node.js, Express, Laravel
+**Database & deployment:** Supabase, Railway
+
+## Featured projects
+- [Project name](repo-link): what it does and what you used. [Live demo](link)
+- [Project name](repo-link): what problem it solves.
+
+## Contact
+[LinkedIn](link) · [Email](mailto:you@example.com) · [Portfolio](link)
